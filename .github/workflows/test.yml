@@ -1,0 +1,29 @@
+name: Check FedRAMP dates
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 12 * * 3"   # every Wednesday, 12:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download the latest FedRAMP rules and build the calendar
+        run: python fedramp_calendar.py --download
+      - name: Run tests
+        run: python -m unittest -v
+      - name: Keep the outputs as evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: fedramp-dates
+          path: output/

@@ -1,0 +1,1158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//fedramp-deadline-calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:FedRAMP Deadlines
+BEGIN:VEVENT
+UID:a191627983997e10fed2b910@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:FedRAMP AFC both: maintain
+DESCRIPTION:AFC (Addressing FedRAMP Communication)\, both: Applies to serv
+ ices maintaining (keeping) certification [status: Consolidated Rules for 
+ 2026] | Source: FRR.AFC.info.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:84a96a25379d206fcaa380e0@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:FedRAMP AFC both: obtain
+DESCRIPTION:AFC (Addressing FedRAMP Communication)\, both: Applies to serv
+ ices obtaining (applying for) certification [status: Consolidated Rules f
+ or 2026] | Source: FRR.AFC.info.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:1b2bae3528ce17f4feb4bea1@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:FedRAMP SCG both: maintain
+DESCRIPTION:SCG (Secure Configuration Guide)\, both: Applies to services m
+ aintaining (keeping) certification [status: Consolidated Rules for 2026] 
+ | Source: FRR.SCG.info.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:a3ece612772f50cdffea8283@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:FedRAMP SCG both: obtain
+DESCRIPTION:SCG (Secure Configuration Guide)\, both: Applies to services o
+ btaining (applying for) certification [status: Consolidated Rules for 202
+ 6] | Source: FRR.SCG.info.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:28b4eb23d3511463539e777f@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:FedRAMP FRD both: grace
+DESCRIPTION:FRD (FedRAMP Definitions)\, both: Grace period ends [status: C
+ onsolidated Rules for 2026] | Source: FRD.info.effective.date.grace.defau
+ lt | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:5dfe5799d26b10ff84ce6225@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:FedRAMP AFC both: grace
+DESCRIPTION:AFC (Addressing FedRAMP Communication)\, both: Grace period en
+ ds [status: Consolidated Rules for 2026] | Source: FRR.AFC.info.effective
+ .date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:17748166d5e0b96fbf9754fa@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:FedRAMP SCG both: grace
+DESCRIPTION:SCG (Secure Configuration Guide)\, both: Grace period ends [st
+ atus: Consolidated Rules for 2026] | Source: FRR.SCG.info.effective.date.
+ grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:a53126463fa7a17c294ba916@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP AGU both: grace
+DESCRIPTION:AGU (Agency Use of FedRAMP Certified Cloud Services)\, both: G
+ race period ends [status: Consolidated Rules for 2026] | Source: FRR.AGU.
+ info.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:5bfc47a6462a0485e210dfac@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP AGU both: maintain
+DESCRIPTION:AGU (Agency Use of FedRAMP Certified Cloud Services)\, both: A
+ pplies to services maintaining (keeping) certification [status: Consolida
+ ted Rules for 2026] | Source: FRR.AGU.info.effective.date.maintain | Rule
+ s version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:d7e5c5fb868e4cafa3f81786@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP AGU both: obtain
+DESCRIPTION:AGU (Agency Use of FedRAMP Certified Cloud Services)\, both: A
+ pplies to services obtaining (applying for) certification [status: Consol
+ idated Rules for 2026] | Source: FRR.AGU.info.effective.date.obtain | Rul
+ es version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:2c548f4f1b635140b6674b31@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP AGU both: optional_adoption
+DESCRIPTION:AGU (Agency Use of FedRAMP Certified Cloud Services)\, both: P
+ roviders may adopt early from this date [status: Consolidated Rules for 2
+ 026] | Source: FRR.AGU.info.effective.date.optional_adoption | Rules vers
+ ion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:ef418a5ecfa7a776fd5cc415@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CCM 20x: obtain
+DESCRIPTION:CCM (Collaborative Continuous Monitoring)\, 20x: Applies to se
+ rvices obtaining (applying for) certification [status: Consolidated Rules
+  for 2026] | Source: FRR.CCM.info.20x.effective.date.obtain | Rules versi
+ on 33
+END:VEVENT
+BEGIN:VEVENT
+UID:3526aaa95b216bb849cef824@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CCM 20x: optional_adoption
+DESCRIPTION:CCM (Collaborative Continuous Monitoring)\, 20x: Providers may
+  adopt early from this date [status: Consolidated Rules for 2026] | Sourc
+ e: FRR.CCM.info.20x.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:2c9bedb4e85bb54d6ebde81a@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CCM Rev5: optional_adoption
+DESCRIPTION:CCM (Collaborative Continuous Monitoring)\, Rev5: Providers ma
+ y adopt early from this date [status: Consolidated Rules for 2026] | Sour
+ ce: FRR.CCM.info.rev5.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:d2d65d34118a4c8a44f2c9b9@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CDS 20x: obtain
+DESCRIPTION:CDS (Certification Data Sharing)\, 20x: Applies to services ob
+ taining (applying for) certification [status: Consolidated Rules for 2026
+ ] | Source: FRR.CDS.info.20x.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:b2a1c96f61a226f82871d0b0@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CDS 20x: optional_adoption
+DESCRIPTION:CDS (Certification Data Sharing)\, 20x: Providers may adopt ea
+ rly from this date [status: Consolidated Rules for 2026] | Source: FRR.CD
+ S.info.20x.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:3184ee2ee80057519fa6b718@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CDS Rev5: optional_adoption
+DESCRIPTION:CDS (Certification Data Sharing)\, Rev5: Providers may adopt e
+ arly from this date [status: Consolidated Rules for 2026] | Source: FRR.C
+ DS.info.rev5.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:ecd77480320c464c53368c61@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CMU 20x: obtain
+DESCRIPTION:CMU (Cryptographic Module Use)\, 20x: Applies to services obta
+ ining (applying for) certification [status: Consolidated Rules for 2026] 
+ | Source: FRR.CMU.info.20x.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:42bfbd46ed874383f9074b01@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CMU 20x: optional_adoption
+DESCRIPTION:CMU (Cryptographic Module Use)\, 20x: Providers may adopt earl
+ y from this date [status: Consolidated Rules for 2026] | Source: FRR.CMU.
+ info.20x.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:8835aa49d6c79bf74e882986@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CMU Rev5: optional_adoption
+DESCRIPTION:CMU (Cryptographic Module Use)\, Rev5: Providers may adopt ear
+ ly from this date [status: Consolidated Rules for 2026] | Source: FRR.CMU
+ .info.rev5.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:469e0c2151ea6b6a5faf3337@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CPO 20x: obtain
+DESCRIPTION:CPO (Certification Package Overview)\, 20x: Applies to service
+ s obtaining (applying for) certification [status: Consolidated Rules for 
+ 2026] | Source: FRR.CPO.info.20x.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:8d98149af8b7de2ecddb2ca0@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CPO 20x: optional_adoption
+DESCRIPTION:CPO (Certification Package Overview)\, 20x: Providers may adop
+ t early from this date [status: Consolidated Rules for 2026] | Source: FR
+ R.CPO.info.20x.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:fd50155e7bb2d8e87d6da216@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP CPO Rev5: optional_adoption
+DESCRIPTION:CPO (Certification Package Overview)\, Rev5: Providers may ado
+ pt early from this date [status: Consolidated Rules for 2026] | Source: F
+ RR.CPO.info.rev5.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:4dd90a11e088c7747140695e@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP FRC 20x: obtain
+DESCRIPTION:FRC (FedRAMP Certification)\, 20x: Applies to services obtaini
+ ng (applying for) certification [status: Consolidated Rules for 2026] | S
+ ource: FRR.FRC.info.20x.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:a20edaceb35eccfb1d34610f@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP FRC 20x: optional_adoption
+DESCRIPTION:FRC (FedRAMP Certification)\, 20x: Providers may adopt early f
+ rom this date [status: Consolidated Rules for 2026] | Source: FRR.FRC.inf
+ o.20x.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:5c978970f0d74a18102def38@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP FRC Rev5: optional_adoption
+DESCRIPTION:FRC (FedRAMP Certification)\, Rev5: Providers may adopt early 
+ from this date [status: Consolidated Rules for 2026] | Source: FRR.FRC.in
+ fo.rev5.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:215fad5eba9d1f257051f2be@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP FRD both: maintain
+DESCRIPTION:FRD (FedRAMP Definitions)\, both: Applies to services maintain
+ ing (keeping) certification [status: Consolidated Rules for 2026] | Sourc
+ e: FRD.info.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:90f7f678ddd89d9d3f411910@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP FRD both: obtain
+DESCRIPTION:FRD (FedRAMP Definitions)\, both: Applies to services obtainin
+ g (applying for) certification [status: Consolidated Rules for 2026] | So
+ urce: FRD.info.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:53f576f14ce9b09d3fe4a802@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP FRD both: optional_adoption
+DESCRIPTION:FRD (FedRAMP Definitions)\, both: Providers may adopt early fr
+ om this date [status: Consolidated Rules for 2026] | Source: FRD.info.eff
+ ective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:a55240aceca8c9b86aedf971@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP IEC 20x: obtain
+DESCRIPTION:IEC (Incident Evaluation and Communication)\, 20x: Applies to 
+ services obtaining (applying for) certification [status: Consolidated Rul
+ es for 2026] | Source: FRR.IEC.info.20x.effective.date.obtain | Rules ver
+ sion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:79e7f7bb5b77733a6b4053ea@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP IEC 20x: optional_adoption
+DESCRIPTION:IEC (Incident Evaluation and Communication)\, 20x: Providers m
+ ay adopt early from this date [status: Consolidated Rules for 2026] | Sou
+ rce: FRR.IEC.info.20x.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:d3de6228def171d63a892886@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP IEC Rev5: optional_adoption
+DESCRIPTION:IEC (Incident Evaluation and Communication)\, Rev5: Providers 
+ may adopt early from this date [status: Consolidated Rules for 2026] | So
+ urce: FRR.IEC.info.rev5.effective.date.optional_adoption | Rules version 
+ 33
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb30b9de626760553752091@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP IVV 20x: obtain
+DESCRIPTION:IVV (Independent Verification and Validation)\, 20x: Applies t
+ o services obtaining (applying for) certification [status: Consolidated R
+ ules for 2026] | Source: FRR.IVV.info.20x.effective.date.obtain | Rules v
+ ersion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:521f678fd41c6776228318df@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP IVV 20x: optional_adoption
+DESCRIPTION:IVV (Independent Verification and Validation)\, 20x: Providers
+  may adopt early from this date [status: Consolidated Rules for 2026] | S
+ ource: FRR.IVV.info.20x.effective.date.optional_adoption | Rules version 
+ 33
+END:VEVENT
+BEGIN:VEVENT
+UID:7a9c7dc64388dd80ec14fc16@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP IVV Rev5: optional_adoption
+DESCRIPTION:IVV (Independent Verification and Validation)\, Rev5: Provider
+ s may adopt early from this date [status: Consolidated Rules for 2026] | 
+ Source: FRR.IVV.info.rev5.effective.date.optional_adoption | Rules versio
+ n 33
+END:VEVENT
+BEGIN:VEVENT
+UID:c69d49cbc17a328eca1646d3@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP MAS 20x: obtain
+DESCRIPTION:MAS (Minimum Assessment Scope)\, 20x: Applies to services obta
+ ining (applying for) certification [status: Consolidated Rules for 2026] 
+ | Source: FRR.MAS.info.20x.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:d06873fc3227bdb68617a6ed@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP MAS 20x: optional_adoption
+DESCRIPTION:MAS (Minimum Assessment Scope)\, 20x: Providers may adopt earl
+ y from this date [status: Consolidated Rules for 2026] | Source: FRR.MAS.
+ info.20x.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:6578310b56aed57298ac18a6@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP MAS Rev5: optional_adoption
+DESCRIPTION:MAS (Minimum Assessment Scope)\, Rev5: Providers may adopt ear
+ ly from this date [status: Consolidated Rules for 2026] | Source: FRR.MAS
+ .info.rev5.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:68eb7833e64b5d403524ba68@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP MKT both: grace
+DESCRIPTION:MKT (Marketplace Listing)\, both: Grace period ends [status: C
+ onsolidated Rules for 2026] | Source: FRR.MKT.info.effective.date.grace.d
+ efault | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:0963527742e91b7a980814c0@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP MKT both: maintain
+DESCRIPTION:MKT (Marketplace Listing)\, both: Applies to services maintain
+ ing (keeping) certification [status: Consolidated Rules for 2026] | Sourc
+ e: FRR.MKT.info.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:c155d0208ac0973dd5ff3f08@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP MKT both: obtain
+DESCRIPTION:MKT (Marketplace Listing)\, both: Applies to services obtainin
+ g (applying for) certification [status: Consolidated Rules for 2026] | So
+ urce: FRR.MKT.info.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:fb67aea955bba6a6e54f9d44@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP MKT both: optional_adoption
+DESCRIPTION:MKT (Marketplace Listing)\, both: Providers may adopt early fr
+ om this date [status: Consolidated Rules for 2026] | Source: FRR.MKT.info
+ .effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:7ef1ef02db5e28c10f385b5b@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP REC both: grace
+DESCRIPTION:REC (FedRAMP Recognition of Independent Assessment Services)\,
+  both: Grace period ends [status: Consolidated Rules for 2026] | Source: 
+ FRR.REC.info.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:60ca8aa5534a68616a96f4c5@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP REC both: maintain
+DESCRIPTION:REC (FedRAMP Recognition of Independent Assessment Services)\,
+  both: Applies to services maintaining (keeping) certification [status: C
+ onsolidated Rules for 2026] | Source: FRR.REC.info.effective.date.maintai
+ n | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:bfe7d95d3ebdb9bc9ce83d0a@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP REC both: obtain
+DESCRIPTION:REC (FedRAMP Recognition of Independent Assessment Services)\,
+  both: Applies to services obtaining (applying for) certification [status
+ : Consolidated Rules for 2026] | Source: FRR.REC.info.effective.date.obta
+ in | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:928de937182d7c613335a578@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP REC both: optional_adoption
+DESCRIPTION:REC (FedRAMP Recognition of Independent Assessment Services)\,
+  both: Providers may adopt early from this date [status: Consolidated Rul
+ es for 2026] | Source: FRR.REC.info.effective.date.optional_adoption | Ru
+ les version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:4552f849d81f20814e5b252d@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP SCN 20x: obtain
+DESCRIPTION:SCN (Significant Change Notification)\, 20x: Applies to servic
+ es obtaining (applying for) certification [status: Consolidated Rules for
+  2026] | Source: FRR.SCN.info.20x.effective.date.obtain | Rules version 3
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:5b5d322277b4953ed19c03a4@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP SCN 20x: optional_adoption
+DESCRIPTION:SCN (Significant Change Notification)\, 20x: Providers may ado
+ pt early from this date [status: Consolidated Rules for 2026] | Source: F
+ RR.SCN.info.20x.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:1e7abafca3c901d6f56d6f33@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP SCN Rev5: optional_adoption
+DESCRIPTION:SCN (Significant Change Notification)\, Rev5: Providers may ad
+ opt early from this date [status: Consolidated Rules for 2026] | Source: 
+ FRR.SCN.info.rev5.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:f34f2a23c05d8b45e7c3f87b@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP SDR 20x: obtain
+DESCRIPTION:SDR (Security Decision Record)\, 20x: Applies to services obta
+ ining (applying for) certification [status: Consolidated Rules for 2026] 
+ | Source: FRR.SDR.info.20x.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:135840713e37ba1624ea9a9e@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP SDR 20x: optional_adoption
+DESCRIPTION:SDR (Security Decision Record)\, 20x: Providers may adopt earl
+ y from this date [status: Consolidated Rules for 2026] | Source: FRR.SDR.
+ info.20x.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:55740328a6b60f912628a9ed@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP SDR Rev5: optional_adoption
+DESCRIPTION:SDR (Security Decision Record)\, Rev5: Providers may adopt ear
+ ly from this date [status: Consolidated Rules for 2026] | Source: FRR.SDR
+ .info.rev5.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:d135964711d7ce6a9a5609d2@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP VDR both: optional_adoption
+DESCRIPTION:VDR (Vulnerability Detection and Response)\, both: Providers m
+ ay adopt early from this date [status: Mandated by CISA BOD 26-04] | Sour
+ ce: FRR.VDR.info.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:e40fd7c5fa40ecf1611ae507@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:FedRAMP VER both: optional_adoption
+DESCRIPTION:VER (Vulnerability Evaluation and Reporting)\, both: Providers
+  may adopt early from this date [status: Mandated by CISA BOD 26-04] | So
+ urce: FRR.VER.info.effective.date.optional_adoption | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e61066cda064333b382e33@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:FedRAMP FRC Rev5: rule_text (FRC-CSF-RDY)
+DESCRIPTION:FRC-CSF-RDY (FedRAMP Ready Conversion): date stated in rule te
+ xt - read the rule | Source: FRR.FRC.data.rev5.CSF.FRC-CSF-RDY | Rules ve
+ rsion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:ae32fa158ce0503ae6d98532@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:FedRAMP VDR both: maintain
+DESCRIPTION:VDR (Vulnerability Detection and Response)\, both: Applies to 
+ services maintaining (keeping) certification [status: Mandated by CISA BO
+ D 26-04] | Source: FRR.VDR.info.effective.date.maintain | Rules version 3
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:f8474abe9687cd81e74d9eca@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:FedRAMP VDR both: obtain
+DESCRIPTION:VDR (Vulnerability Detection and Response)\, both: Applies to 
+ services obtaining (applying for) certification [status: Mandated by CISA
+  BOD 26-04] | Source: FRR.VDR.info.effective.date.obtain | Rules version 
+ 33
+END:VEVENT
+BEGIN:VEVENT
+UID:8bdbaf887571ec7dc0c1b08b@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:FedRAMP VER both: maintain
+DESCRIPTION:VER (Vulnerability Evaluation and Reporting)\, both: Applies t
+ o services maintaining (keeping) certification [status: Mandated by CISA 
+ BOD 26-04] | Source: FRR.VER.info.effective.date.maintain | Rules version
+  33
+END:VEVENT
+BEGIN:VEVENT
+UID:6d2f633697eab5d2a3acc3be@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:FedRAMP VER both: obtain
+DESCRIPTION:VER (Vulnerability Evaluation and Reporting)\, both: Applies t
+ o services obtaining (applying for) certification [status: Mandated by CI
+ SA BOD 26-04] | Source: FRR.VER.info.effective.date.obtain | Rules versio
+ n 33
+END:VEVENT
+BEGIN:VEVENT
+UID:47d929e7efcbab0ace008e09@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CCM 20x: grace
+DESCRIPTION:CCM (Collaborative Continuous Monitoring)\, 20x: Grace period 
+ ends (or until next assessment) [status: Consolidated Rules for 2026] | S
+ ource: FRR.CCM.info.20x.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd27ea6a7fc9410e704b510@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CCM 20x: maintain
+DESCRIPTION:CCM (Collaborative Continuous Monitoring)\, 20x: Applies to se
+ rvices maintaining (keeping) certification [status: Consolidated Rules fo
+ r 2026] | Source: FRR.CCM.info.20x.effective.date.maintain | Rules versio
+ n 33
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fd22e41c5ec14d7a55fa4c@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CCM Rev5: obtain
+DESCRIPTION:CCM (Collaborative Continuous Monitoring)\, Rev5: Applies to s
+ ervices obtaining (applying for) certification [status: Consolidated Rule
+ s for 2026] | Source: FRR.CCM.info.rev5.effective.date.obtain | Rules ver
+ sion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:568fc7a6f2c8fc6fbffef2a0@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CDS 20x: grace
+DESCRIPTION:CDS (Certification Data Sharing)\, 20x: Grace period ends (or 
+ until next assessment) [status: Consolidated Rules for 2026] | Source: FR
+ R.CDS.info.20x.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:7cdc33e62fff1dff499a2cdc@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CDS 20x: maintain
+DESCRIPTION:CDS (Certification Data Sharing)\, 20x: Applies to services ma
+ intaining (keeping) certification [status: Consolidated Rules for 2026] |
+  Source: FRR.CDS.info.20x.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:0f8306fa6e33d80bb2d3958f@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CDS Rev5: obtain
+DESCRIPTION:CDS (Certification Data Sharing)\, Rev5: Applies to services o
+ btaining (applying for) certification [status: Consolidated Rules for 202
+ 6] | Source: FRR.CDS.info.rev5.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:52b238d1a199867dbe4bcf0b@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CMU 20x: grace
+DESCRIPTION:CMU (Cryptographic Module Use)\, 20x: Grace period ends (or un
+ til next assessment) [status: Consolidated Rules for 2026] | Source: FRR.
+ CMU.info.20x.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:3cc84af8f76bbc64a1262240@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CMU 20x: maintain
+DESCRIPTION:CMU (Cryptographic Module Use)\, 20x: Applies to services main
+ taining (keeping) certification [status: Consolidated Rules for 2026] | S
+ ource: FRR.CMU.info.20x.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:6a0f44ac0e4b31f24acb018e@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CMU Rev5: maintain
+DESCRIPTION:CMU (Cryptographic Module Use)\, Rev5: Applies to services mai
+ ntaining (keeping) certification [status: Consolidated Rules for 2026] | 
+ Source: FRR.CMU.info.rev5.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:bd9fd9321ebea9f814672fb7@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CMU Rev5: obtain
+DESCRIPTION:CMU (Cryptographic Module Use)\, Rev5: Applies to services obt
+ aining (applying for) certification [status: Consolidated Rules for 2026]
+  | Source: FRR.CMU.info.rev5.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:e4107429de7d3d6660159fa6@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CPO 20x: grace
+DESCRIPTION:CPO (Certification Package Overview)\, 20x: Grace period ends 
+ (or until next assessment) [status: Consolidated Rules for 2026] | Source
+ : FRR.CPO.info.20x.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:44e0cf436d93d4a33bff149c@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CPO 20x: maintain
+DESCRIPTION:CPO (Certification Package Overview)\, 20x: Applies to service
+ s maintaining (keeping) certification [status: Consolidated Rules for 202
+ 6] | Source: FRR.CPO.info.20x.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:f657d6c02041d66448735c68@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP CPO Rev5: obtain
+DESCRIPTION:CPO (Certification Package Overview)\, Rev5: Applies to servic
+ es obtaining (applying for) certification [status: Consolidated Rules for
+  2026] | Source: FRR.CPO.info.rev5.effective.date.obtain | Rules version 
+ 33
+END:VEVENT
+BEGIN:VEVENT
+UID:12e2e3cf04048cbbdff8bac7@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP FRC 20x: grace
+DESCRIPTION:FRC (FedRAMP Certification)\, 20x: Grace period ends (or until
+  next assessment) [status: Consolidated Rules for 2026] | Source: FRR.FRC
+ .info.20x.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:3e5f1e37959a765db5c082b6@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP FRC 20x: maintain
+DESCRIPTION:FRC (FedRAMP Certification)\, 20x: Applies to services maintai
+ ning (keeping) certification [status: Consolidated Rules for 2026] | Sour
+ ce: FRR.FRC.info.20x.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:25122d3948f861211356e382@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP FRC Rev5: grace
+DESCRIPTION:FRC (FedRAMP Certification)\, Rev5: Grace period ends (or unti
+ l next assessment) [status: Consolidated Rules for 2026] | Source: FRR.FR
+ C.info.rev5.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:a461507a4122e6822f5588f6@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP FRC Rev5: maintain
+DESCRIPTION:FRC (FedRAMP Certification)\, Rev5: Applies to services mainta
+ ining (keeping) certification [status: Consolidated Rules for 2026] | Sou
+ rce: FRR.FRC.info.rev5.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:93db03df580a43464ee3d903@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP FRC Rev5: obtain
+DESCRIPTION:FRC (FedRAMP Certification)\, Rev5: Applies to services obtain
+ ing (applying for) certification [status: Consolidated Rules for 2026] | 
+ Source: FRR.FRC.info.rev5.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:951f5e12524195eca8339de9@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP IEC 20x: grace
+DESCRIPTION:IEC (Incident Evaluation and Communication)\, 20x: Grace perio
+ d ends (or until next assessment) [status: Consolidated Rules for 2026] |
+  Source: FRR.IEC.info.20x.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:4a48f7b9011b3cdb46d74bd4@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP IEC 20x: maintain
+DESCRIPTION:IEC (Incident Evaluation and Communication)\, 20x: Applies to 
+ services maintaining (keeping) certification [status: Consolidated Rules 
+ for 2026] | Source: FRR.IEC.info.20x.effective.date.maintain | Rules vers
+ ion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:39e781abcf8c824faa1d9d1d@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP IEC Rev5: maintain
+DESCRIPTION:IEC (Incident Evaluation and Communication)\, Rev5: Applies to
+  services maintaining (keeping) certification [status: Consolidated Rules
+  for 2026] | Source: FRR.IEC.info.rev5.effective.date.maintain | Rules ve
+ rsion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:4341027db1c61eced4654517@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP IEC Rev5: obtain
+DESCRIPTION:IEC (Incident Evaluation and Communication)\, Rev5: Applies to
+  services obtaining (applying for) certification [status: Consolidated Ru
+ les for 2026] | Source: FRR.IEC.info.rev5.effective.date.obtain | Rules v
+ ersion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:7a7e47deb9d4f67c62f69ed3@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP IVV 20x: grace
+DESCRIPTION:IVV (Independent Verification and Validation)\, 20x: Grace per
+ iod ends (or until next assessment) [status: Consolidated Rules for 2026]
+  | Source: FRR.IVV.info.20x.effective.date.grace.default | Rules version 
+ 33
+END:VEVENT
+BEGIN:VEVENT
+UID:135d1d783405368357d67d39@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP IVV 20x: maintain
+DESCRIPTION:IVV (Independent Verification and Validation)\, 20x: Applies t
+ o services maintaining (keeping) certification [status: Consolidated Rule
+ s for 2026] | Source: FRR.IVV.info.20x.effective.date.maintain | Rules ve
+ rsion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:ab8b2c68565cce9f1fd56374@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP IVV Rev5: grace
+DESCRIPTION:IVV (Independent Verification and Validation)\, Rev5: Grace pe
+ riod ends (or until next assessment) [status: Consolidated Rules for 2026
+ ] | Source: FRR.IVV.info.rev5.effective.date.grace.default | Rules versio
+ n 33
+END:VEVENT
+BEGIN:VEVENT
+UID:ed52d81823311ac58dfe7b42@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP IVV Rev5: maintain
+DESCRIPTION:IVV (Independent Verification and Validation)\, Rev5: Applies 
+ to services maintaining (keeping) certification [status: Consolidated Rul
+ es for 2026] | Source: FRR.IVV.info.rev5.effective.date.maintain | Rules 
+ version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:9b846c47bb5ba8bf7270b2d5@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP IVV Rev5: obtain
+DESCRIPTION:IVV (Independent Verification and Validation)\, Rev5: Applies 
+ to services obtaining (applying for) certification [status: Consolidated 
+ Rules for 2026] | Source: FRR.IVV.info.rev5.effective.date.obtain | Rules
+  version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:c6a4e8c8598ddf8c8f49fbb1@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP MAS 20x: grace
+DESCRIPTION:MAS (Minimum Assessment Scope)\, 20x: Grace period ends (or un
+ til next assessment) [status: Consolidated Rules for 2026] | Source: FRR.
+ MAS.info.20x.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:e5fc73f5b8432bfc3e354fb2@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP MAS 20x: maintain
+DESCRIPTION:MAS (Minimum Assessment Scope)\, 20x: Applies to services main
+ taining (keeping) certification [status: Consolidated Rules for 2026] | S
+ ource: FRR.MAS.info.20x.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:7ac803bc6cd0749a79b3d0de@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP MAS Rev5: grace
+DESCRIPTION:MAS (Minimum Assessment Scope)\, Rev5: Grace period ends (or u
+ ntil next assessment) [status: Consolidated Rules for 2026] | Source: FRR
+ .MAS.info.rev5.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:4be0f5bc7db58275c6504ccc@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP MAS Rev5: maintain
+DESCRIPTION:MAS (Minimum Assessment Scope)\, Rev5: Applies to services mai
+ ntaining (keeping) certification [status: Consolidated Rules for 2026] | 
+ Source: FRR.MAS.info.rev5.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:9aabf2c6597143e2a3d5b8b0@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP MAS Rev5: obtain
+DESCRIPTION:MAS (Minimum Assessment Scope)\, Rev5: Applies to services obt
+ aining (applying for) certification [status: Consolidated Rules for 2026]
+  | Source: FRR.MAS.info.rev5.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:4b78dcc9e6c3ced9aaa41810@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP SCN 20x: grace
+DESCRIPTION:SCN (Significant Change Notification)\, 20x: Grace period ends
+  (or until next assessment) [status: Consolidated Rules for 2026] | Sourc
+ e: FRR.SCN.info.20x.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:e64edcab997bb94b16081b4b@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP SCN 20x: maintain
+DESCRIPTION:SCN (Significant Change Notification)\, 20x: Applies to servic
+ es maintaining (keeping) certification [status: Consolidated Rules for 20
+ 26] | Source: FRR.SCN.info.20x.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:a2d041d2b99a30fc51048d00@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP SCN Rev5: maintain
+DESCRIPTION:SCN (Significant Change Notification)\, Rev5: Applies to servi
+ ces maintaining (keeping) certification [status: Consolidated Rules for 2
+ 026] | Source: FRR.SCN.info.rev5.effective.date.maintain | Rules version 
+ 33
+END:VEVENT
+BEGIN:VEVENT
+UID:afddb2c67e97b595d0168541@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP SCN Rev5: obtain
+DESCRIPTION:SCN (Significant Change Notification)\, Rev5: Applies to servi
+ ces obtaining (applying for) certification [status: Consolidated Rules fo
+ r 2026] | Source: FRR.SCN.info.rev5.effective.date.obtain | Rules version
+  33
+END:VEVENT
+BEGIN:VEVENT
+UID:b102e95e53079e5cb8ab2b5e@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP SDR 20x: grace
+DESCRIPTION:SDR (Security Decision Record)\, 20x: Grace period ends (or un
+ til next assessment) [status: Consolidated Rules for 2026] | Source: FRR.
+ SDR.info.20x.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:83c0faccd92d27e8b77c0696@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP SDR 20x: maintain
+DESCRIPTION:SDR (Security Decision Record)\, 20x: Applies to services main
+ taining (keeping) certification [status: Consolidated Rules for 2026] | S
+ ource: FRR.SDR.info.20x.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:14442ef54356cfb6218f6b40@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:FedRAMP SDR Rev5: obtain
+DESCRIPTION:SDR (Security Decision Record)\, Rev5: Applies to services obt
+ aining (applying for) certification [status: Consolidated Rules for 2026]
+  | Source: FRR.SDR.info.rev5.effective.date.obtain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:6ee2b4cda0b3227b537976ef@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:FedRAMP VDR both: grace
+DESCRIPTION:VDR (Vulnerability Detection and Response)\, both: Grace perio
+ d ends [status: Mandated by CISA BOD 26-04] | Source: FRR.VDR.info.effect
+ ive.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:7be82e7a9a18d70acac7acf1@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:FedRAMP VER both: grace
+DESCRIPTION:VER (Vulnerability Evaluation and Reporting)\, both: Grace per
+ iod ends [status: Mandated by CISA BOD 26-04] | Source: FRR.VER.info.effe
+ ctive.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:1aef57d8c7ea1c3ec565d8c5@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:FedRAMP CCM Rev5: maintain
+DESCRIPTION:CCM (Collaborative Continuous Monitoring)\, Rev5: Applies to s
+ ervices maintaining (keeping) certification [status: Consolidated Rules f
+ or 2026] | Source: FRR.CCM.info.rev5.effective.date.maintain | Rules vers
+ ion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:496611947dd4869df2e8e179@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:FedRAMP CMU Rev5: grace
+DESCRIPTION:CMU (Cryptographic Module Use)\, Rev5: Grace period ends [stat
+ us: Consolidated Rules for 2026] | Source: FRR.CMU.info.rev5.effective.da
+ te.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:420b9d5b0cff2a2f8e716999@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:FedRAMP IEC Rev5: grace
+DESCRIPTION:IEC (Incident Evaluation and Communication)\, Rev5: Grace peri
+ od ends [status: Consolidated Rules for 2026] | Source: FRR.IEC.info.rev5
+ .effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:941fc218053f34e64c14ca5b@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:FedRAMP SCN Rev5: grace
+DESCRIPTION:SCN (Significant Change Notification)\, Rev5: Grace period end
+ s [status: Consolidated Rules for 2026] | Source: FRR.SCN.info.rev5.effec
+ tive.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:ff7cb7f0a48afc0500849ff9@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:FedRAMP CPO Rev5: grace
+DESCRIPTION:CPO (Certification Package Overview)\, Rev5: Grace period ends
+  (or until next assessment) [status: Consolidated Rules for 2026] | Sourc
+ e: FRR.CPO.info.rev5.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:36dea2c534621d1de736101f@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:FedRAMP CPO Rev5: maintain
+DESCRIPTION:CPO (Certification Package Overview)\, Rev5: Applies to servic
+ es maintaining (keeping) certification [status: Consolidated Rules for 20
+ 26] | Source: FRR.CPO.info.rev5.effective.date.maintain | Rules version 3
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:2d1c09286f7cd04554116771@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:FedRAMP CDS Rev5: maintain
+DESCRIPTION:CDS (Certification Data Sharing)\, Rev5: Applies to services m
+ aintaining (keeping) certification [status: Consolidated Rules for 2026] 
+ | Source: FRR.CDS.info.rev5.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:2fdad0e377f39b4ffe7b026d@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:FedRAMP SDR Rev5: grace
+DESCRIPTION:SDR (Security Decision Record)\, Rev5: Grace period ends (or u
+ ntil next assessment) [status: Consolidated Rules for 2026] | Source: FRR
+ .SDR.info.rev5.effective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:8279e5881689cc6db14fdcd7@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:FedRAMP SDR Rev5: maintain
+DESCRIPTION:SDR (Security Decision Record)\, Rev5: Applies to services mai
+ ntaining (keeping) certification [status: Consolidated Rules for 2026] | 
+ Source: FRR.SDR.info.rev5.effective.date.maintain | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:9ff1f4ee04efdb47e5ffc054@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:FedRAMP CCM Rev5: grace
+DESCRIPTION:CCM (Collaborative Continuous Monitoring)\, Rev5: Grace period
+  ends [status: Consolidated Rules for 2026] | Source: FRR.CCM.info.rev5.e
+ ffective.date.grace.default | Rules version 33
+END:VEVENT
+BEGIN:VEVENT
+UID:50e8c685acfa5387a485bc14@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:FedRAMP FRC Rev5: rule_text (FRC-CSF-RDY)
+DESCRIPTION:FRC-CSF-RDY (FedRAMP Ready Conversion): date stated in rule te
+ xt - read the rule | Source: FRR.FRC.data.rev5.CSF.FRC-CSF-RDY | Rules ve
+ rsion 33
+END:VEVENT
+BEGIN:VEVENT
+UID:8ba845b8c3849beb3073a966@fedramp-deadline-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:FedRAMP CDS Rev5: grace
+DESCRIPTION:CDS (Certification Data Sharing)\, Rev5: Grace period ends [st
+ atus: Consolidated Rules for 2026] | Source: FRR.CDS.info.rev5.effective.
+ date.grace.default | Rules version 33
+END:VEVENT
+END:VCALENDAR
